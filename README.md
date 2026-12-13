@@ -1,6 +1,7 @@
 # Bias-Variance & Regularization Explorer
 
 An interactive Streamlit + Plotly web app for building intuition around **underfitting (high bias)**, **overfitting (high variance)**, **learning curves**, and **L1/L2 regularization** (**Lasso**, **Ridge**, and **Elastic Net**).
+working website : overfitting-and-regularization-explorer-hlptwscxrq28q2dczsyrrn.streamlit.app
 
 ## Features
 
